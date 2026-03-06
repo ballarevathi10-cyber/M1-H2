@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">App Multi-Idioma</string>
+    <string name="welcome">¡Bienvenido a nuestra App Internacional!</string>
+    <string name="description">Esta aplicación cambia dinámicamente de idioma según la configuración de su dispositivo. Soporta múltiples idiomas incluyendo inglés, español, francés y alemán.</string>
+    <string name="current_language">Idioma Actual: Español</string>
+    <string name="change_language">Cambiar Idioma</string>
+    <string name="features">Características de la App:</string>
+    <string name="feature1">• Detección automática de idioma</string>
+    <string name="feature2">• Diseño de UI atractivo</string>
+    <string name="feature3">• Archivos de recursos mínimos</string>
+    <string name="feature4">• Fácil de extender</string>
+    <string name="language_selection">Seleccionar Idioma</string>
+    <string name="english">Inglés</string>
+    <string name="spanish">Español</string>
+    <string name="french">Francés</string>
+    <string name="german">Alemán</string>
+    <string name="device_locale">Configuración Regional: %s</string>
+    <string name="language_change_note">Nota: Para cambiar el idioma de forma permanente, cambie el idioma de su dispositivo en la configuración del sistema.</string>
+</resources>
